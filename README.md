@@ -14,7 +14,17 @@ Sleeves is a web application for discovering and keeping albums as if they were 
 
 ## Status
 
-Project started on December 5, 2026. This first delivery contains documentation only; there is no runnable application or installation procedure yet. The next increment is **v0.1: The Wall**.
+Project started on December 5, 2026. The first increment toward **v0.1: The Wall** is a runnable visual prototype with one fictional album and a native album details dialog. Navigation, placement, adding albums, and persistence are not implemented yet.
+
+## Run locally
+
+Requires Node.js 20 or newer. No dependency installation is needed.
+
+```sh
+npm run dev
+```
+
+Open http://127.0.0.1:5173. Select the sleeve to open its details; use Close or Escape to dismiss them. Stop the server with Ctrl+C. Run `npm run check` for JavaScript syntax checks (not behavioral tests).
 
 ## Documentation
 
@@ -24,6 +34,6 @@ Project started on December 5, 2026. This first delivery contains documentation 
 
 ## How we will build
 
-Work in small, verifiable increments: explain the goal, implement one piece, test its behavior, review it, and create a focused commit. Gael will learn the decisions and code as we build. A commit records a change; a release groups changes into a usable experience.
+Work in small, verifiable increments: explain the goal, implement one piece, test its behavior, review it, and create a focused commit. A commit records a change; a release groups changes into a usable experience.
 
 The documentation distinguishes confirmed agreements from pending proposals. Deployment, music integrations, and synchronization are not configured yet.

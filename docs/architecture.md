@@ -1,6 +1,14 @@
 # Architecture and technologies
 
-No application has been implemented yet. We will build a web application incrementally.
+The first increment uses native HTML, CSS, and JavaScript with a dependency-free Node.js development server. This is a small visual prototype, not the final application architecture.
+
+## Initial implementation decision
+
+Use DOM/CSS for the first sleeve and a native HTML dialog for details, including keyboard dismissal and browser-managed focus. The artwork is an original CSS composition for a fictional album. No remote assets or API keys are required. React and TypeScript remain proposals for the collection implementation.
+
+`index.html` defines the page, `src/style.css` its appearance, and `src/main.js` the dialog interaction. `scripts/serve.mjs` binds to loopback and serves an explicit allowlist of public files. It is a development server only. There are no package dependencies or build step yet.
+
+Validation: JavaScript syntax checks passed and the development server reported startup. HTTP checks were blocked by the execution environment (`EACCES` on loopback); the browser connection also timed out. Visual appearance, dialog opening/closing, keyboard focus, and narrow-screen layout still require manual verification. No behavioral test pass is claimed.
 
 ## Retrieved proposals
 

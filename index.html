@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sleeves — The Wall</title>
+  <link rel="stylesheet" href="/src/style.css">
+  <script type="module" src="/src/main.js"></script>
+</head>
+
+<body>
+  <header><a class="wordmark" href="/">sleeves<span>®</span></a><span class="location">THE WALL</span></header>
+  <main>
+    <div class="intro">
+      <p class="eyebrow">A PLACE FOR YOUR MUSIC</p>
+      <h1>Keep it close.</h1>
+      <p>The records that stay with you.</p>
+    </div>
+    <section class="wall" aria-label="Your album wall">
+      <button class="sleeve" aria-label="Open details for Still Life by Sleeves Studio" aria-haspopup="dialog">
+        <span class="artwork" role="img" aria-label="Sample artwork: an orange sun above a green landscape"><span
+            class="art-title">STILL<br>LIFE</span><span class="sun"></span><span class="landscape"></span><span
+            class="art-artist">SLEEVES STUDIO</span></span>
+      </button>
+      <p class="caption">Still Life <span>— Sleeves Studio</span></p>
+    </section>
+    <p class="hint">Every record has a place. This one is a beginning.</p>
+  </main>
+  <footer><span>A wall for the music that lives with you.</span><span>01 / A FIRST SLEEVE</span></footer>
+  <dialog aria-labelledby="album-title">
+    <form method="dialog"><button class="close" aria-label="Close album details">Close ×</button></form>
+    <p class="eyebrow">ON YOUR WALL</p>
+    <h2 id="album-title">Still Life</h2>
+    <p>Sleeves Studio</p>
+    <p class="description">A fictional album with original CSS artwork, made to explore your first wall. Real albums
+      will come later.</p>
+  </dialog>
+</body>
+
+</html>

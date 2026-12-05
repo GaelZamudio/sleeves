@@ -1,0 +1,8 @@
+{
+  "name": "sleeves",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": { "dev": "node scripts/serve.mjs", "check": "node --check scripts/serve.mjs && node --check src/main.js" },
+  "engines": { "node": ">=20" }
+}

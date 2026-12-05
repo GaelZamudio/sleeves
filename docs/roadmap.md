@@ -8,6 +8,8 @@ Create the README, agent instructions, vision, architecture, and roadmap. This d
 
 ## v0.1 - The Wall
 
+First increment implemented: local development server, static white wall, one fictional sleeve, and a basic details dialog. Navigation, multiple placements, adding albums, and empty states remain pending. This is not a completed v0.1 release.
+
 Frontend foundation and sample data; a navigable white wall, artwork presented as sleeves, individual placements, and a basic detail view on selection. Add and place sample albums, handle empty states, and provide basic accessibility.
 
 Exit criteria: run locally, place and inspect albums, navigate the wall, and verify core interactions without external services. Review appearance and interaction alongside behavioral tests. Do not promise persistence across sessions yet.
