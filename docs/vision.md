@@ -22,6 +22,6 @@ Let album artwork lead, with white space, calm, and a subtle sense of physical m
 
 An album detail view with artist, title, year, tracks, and genres; favorites, notes, and optional ratings. A journal and export functionality in later stages. Personal accounts and synchronization through Supabase, versus a local mode, still need to be settled before implementation.
 
-## Sources and limitations
+## Decision status
 
-Reconstructed on December 5, 2026. The wall, crate, optional reviews, and freedom to listen are explicit agreements. The stack and expanded roadmap originated in earlier assistant proposals; they are not final technical choices. Retrieval does not guarantee coverage of every historical message.
+The wall, crate, optional reviews, and freedom to listen are core product requirements. React, TypeScript, and Vite are selected for the frontend. Future integrations and release sequencing remain proposals; see the architecture and roadmap documents for their current status.

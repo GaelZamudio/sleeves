@@ -18,13 +18,22 @@ Project started on December 5, 2026. The first increment toward **v0.1: The Wall
 
 ## Run locally
 
-Requires Node.js 20 or newer. No dependency installation is needed.
+Requires Node.js 22.12+ (22.x) or 24+. The original Node.js 20.12.1 installation is too old for this toolchain. Stop the previous development server with Ctrl+C before starting Vite.
 
 ```sh
+npm install
 npm run dev
 ```
 
-Open http://127.0.0.1:5173. Select the sleeve to open its details; use Close or Escape to dismiss them. Stop the server with Ctrl+C. Run `npm run check` for JavaScript syntax checks (not behavioral tests).
+Open http://127.0.0.1:5173. Select the sleeve to open its details; use Close or Escape to dismiss them. Stop the server with Ctrl+C.
+
+- `npm run check`: TypeScript type checking.
+- `npm run build`: type checking followed by a production build in `dist/`.
+- `npm run preview`: serve the build locally at http://127.0.0.1:4173 (run build first).
+
+The React migration preserves the single-album prototype. Dependencies are installed, type checking and the production build pass, and basic dialog interactions were manually confirmed in the browser. The navigable wall is the next increment. Keep `package-lock.json` in Git; subsequent installs can use `npm ci`.
+
+On Windows PowerShell, if script execution policy blocks `npm.ps1`, use `npm.cmd` in place of `npm` in these commands.
 
 ## Documentation
 

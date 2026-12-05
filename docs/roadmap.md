@@ -1,14 +1,16 @@
 # Roadmap and releases
 
-The next confirmed stage is v0.1: The Wall. Later stages preserve the previously proposed roadmap; placing The Crate in v0.2 is a sequencing proposal introduced in this documentation, not a retrieved historical agreement. No delivery dates are promised.
+The active stage is v0.1: The Wall. Later stages, including The Crate in v0.2, are proposed sequencing and may change as the project develops. No delivery dates are promised.
 
 ## Preparation
 
-Create the README, agent instructions, vision, architecture, and roadmap. This documentation delivery does not constitute a completed v0.1.
+Establish the README, vision, architecture, and roadmap. Documentation alone does not constitute a completed v0.1.
 
 ## v0.1 - The Wall
 
 First increment implemented: local development server, static white wall, one fictional sleeve, and a basic details dialog. Navigation, multiple placements, adding albums, and empty states remain pending. This is not a completed v0.1 release.
+
+Migration to React + TypeScript + Vite is complete: dependencies installed, type checks and production build passed, and basic dialog interactions manually confirmed. Next: replace the introductory layout with a wall-first interface and implement navigation with several sample albums. Keyboard focus and narrow-screen layout still need explicit review.
 
 Frontend foundation and sample data; a navigable white wall, artwork presented as sleeves, individual placements, and a basic detail view on selection. Add and place sample albums, handle empty states, and provide basic accessibility.
 
@@ -18,7 +20,7 @@ Suggested increments: runnable foundation, wall with one sleeve, multiple placem
 
 ## v0.2 - Discover and save: The Crate
 
-Historical proposal: search, metadata, and Spotify. Also integrate the crate to complete the core flow, with real artwork and an optional review when moving an album to the wall.
+Proposed scope: search, metadata, and Spotify links. Integrate the crate to complete the core flow, with real artwork and an optional review when moving an album to the wall.
 
 Exit criteria: search, save, and move to the wall both with and without a review. Allow direct addition of previously heard albums and handle empty searches and provider failures. Split the delivery if it becomes too large.
 
@@ -30,7 +32,7 @@ Exit criteria: restore the crate, wall, placements, and reviews in another sessi
 
 ## v0.4 - Personal memories
 
-Historical proposal: journal and export. Basic optional reviews belong to the core flow and must not be postponed until this stage.
+Proposed scope: journal and export. Basic optional reviews belong to the core flow and must not be postponed until this stage.
 
 Exit criteria: preserve reflections and export data within the agreed scope without requiring journal entries or ratings.
 
@@ -44,4 +46,4 @@ A commit records a small, focused change. Several commits form a usable release.
 
 When closing a release, verify its criteria, review changes, explain limitations, and create a Git tag when appropriate. Tagging, pushing, and deploying are separate actions.
 
-For each increment, explain the goal, technical decision, relevant code, and verification. Explanations should accompany actual work: Gael should understand how what we build works and why we choose each tool.
+For each increment, document the goal, technical decisions, relevant code, and verification so contributors can understand the implementation and its tradeoffs.

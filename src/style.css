@@ -1,4 +1,7 @@
 * { box-sizing: border-box; }
+#root { min-height: 100svh; display: flex; flex-direction: column; }
+.art-title { max-width: 150px; text-transform: uppercase; }
+.art-artist { text-transform: uppercase; }
 :root { font-family: Arial, sans-serif; color: #30332e; background: #f8f8f4; }
 body { margin: 0; min-height: 100svh; display: flex; flex-direction: column; background: radial-gradient(ellipse at 45% 35%, #fff 0%, #f8f8f4 65%, #eeeee9 100%); }
 header { padding: 30px 5vw; display: flex; align-items: center; justify-content: space-between; }

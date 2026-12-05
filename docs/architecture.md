@@ -1,29 +1,31 @@
 # Architecture and technologies
 
-The first increment uses native HTML, CSS, and JavaScript with a dependency-free Node.js development server. This is a small visual prototype, not the final application architecture.
+The frontend uses React 19, TypeScript 5.9, and Vite 7 with the React plugin. The original dependency-free development server has been removed.
 
 ## Initial implementation decision
 
-Use DOM/CSS for the first sleeve and a native HTML dialog for details, including keyboard dismissal and browser-managed focus. The artwork is an original CSS composition for a fictional album. No remote assets or API keys are required. React and TypeScript remain proposals for the collection implementation.
+Use DOM/CSS for the first sleeve and a native HTML dialog for details, including keyboard dismissal and browser-managed focus. The artwork is an original CSS composition for a fictional album. No remote assets or API keys are required.
 
-`index.html` defines the page, `src/style.css` its appearance, and `src/main.js` the dialog interaction. `scripts/serve.mjs` binds to loopback and serves an explicit allowlist of public files. It is a development server only. There are no package dependencies or build step yet.
+`index.html` loads `src/main.tsx`, which mounts `App` into the root element. `App` owns the selected-album state; `Wall`, `AlbumSleeve`, and `AlbumDetails` receive typed props. Sample album data lives in `src/data/albums.ts`. An effect synchronizes React selection with the native dialog; its close event clears selection so it can be reopened after Close or Escape. Existing CSS is preserved with a flex container for the React root.
 
-Validation: JavaScript syntax checks passed and the development server reported startup. HTTP checks were blocked by the execution environment (`EACCES` on loopback); the browser connection also timed out. Visual appearance, dialog opening/closing, keyboard focus, and narrow-screen layout still require manual verification. No behavioral test pass is claimed.
+Vite serves development files on loopback port 5173; preview uses 4173. Both require a free port. The build runs `tsc --noEmit` before Vite; transformation alone does not check types. `dist/` is generated output, not source. Use Node.js 22.12+ (22.x) or 24+. Exact dependency resolutions are recorded in package-lock.json.
 
-## Retrieved proposals
+Validation: `npm.cmd run build` passed on Node.js 26.14.0 with Vite 7.3.8, including TypeScript checks. Basic browser dialog checks (opening, Close, Escape, and reopening) were manually confirmed. Keyboard focus restoration and narrow-screen layout still need explicit verification. This migration does not complete v0.1.
+
+## Technology decisions and proposals
 
 | Area | Technology or approach | Status |
 | --- | --- | --- |
-| Frontend | React + TypeScript | Proposed |
+| Frontend | React + TypeScript | Implemented |
+| Tooling | Vite + React plugin | Installed; build verified |
 | Wall | Three.js / React Three Fiber | Proposed; evaluate DOM/CSS for v0.1 |
 | Data and accounts | Supabase Auth + PostgreSQL | Proposed |
 | Hosting | Vercel | Proposed, not configured |
 | Metadata | MusicBrainz | Candidate |
 | Artwork | Cover Art Archive | Candidate |
 | Listening | Spotify links | Desired feature; link resolution undecided |
-| Remote | GaelZamudio/sleeves | Verified |
 
-Dependency versions, build tooling, and a testing library have not been selected. Consult official documentation when implementing integrations.
+Dependency ranges are declared in package.json. No behavioral testing library has been selected. Consult official documentation when implementing integrations.
 
 ## Proposed conceptual structure
 
